@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <link rel="icon" href="logo.png" type="image/png">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MANO</title>
+
+  <!-- Police (optionnel) : Kufam -->
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kufam:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="mano.css" />
+</head> 
+
+<body class="site">
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-inner">
+    
+
+      <!-- Logo -->
+      <a class="brand" href="#top">
+          <a href="landing.html">
+  <img class="brand-logo" src="logo.png" alt="Logo Mano">
+      </a>
+
+      <!-- Liens -->
+      <nav class="nav-links" aria-label="Navigation">
+        <a href="#page2.html">Fonctionnalités</a>
+        <a href="#produits">Produits</a>
+        <a href="#demonstrations">Démonstrations</a>
+        <a href="#apropos">A propos</a>
+        <a href="#contact">Contactez-nous</a>
+      </nav>
+
+      <!-- Recherche + icône -->
+      <div class="nav-right">
+        <form class="search" action="#" method="get">
+          <input type="search" name="q" placeholder="Recherche" aria-label="Recherche">
+        </form>
+
+        <!-- Icône profil (tu peux remplacer par une image si tu veux) -->
+<button class="icon-btn" type="button" aria-label="Compte">
+  <span class="icon-circle"></span>
+</button>
+   
+      </div>
+
+    </div>
+  </header>
+  <main class="page">
+  <section class="card contact-card">
+
+    <header class="hero">
+      <h1 class="hero-title">Contactez-nous !</h1>
+      <p class="p contact-sub">
+        Une question, un besoin ou une envie de tester MANO ?<br>
+        Notre équipe est à votre écoute pour vous accompagner, répondre à vos questions ou organiser une démonstration.<br>
+        N'hésitez pas à nous contacter, nous vous répondrons rapidement.
+      </p>
+    </header>
+
+    <form class="contact-form" action="#" method="post">
+      <div class="field">
+        <label for="nom">Nom </label>
+        <input id="nom" name="nom" type="text" placeholder="RADANOVIC"required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email"  placeholder="KellyanleBIGBOSS94500@gmail.com..."required>
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="7" placeholder="Ecrivez votre message..." required></textarea>
+      </div>
+
+      <label class="check">
+        <input type="checkbox" required>
+        <span>J'accepte les <a href="#">termes</a></span>
+      </label>
+
+      <div class="btn-center">
+        <button class="btn btn-primary" type="submit">Envoyer</button>
+      </div>
+    </form>
+    
+
+  </section>
+</main>
+
+    <footer class="footer">
+  <div class="footer-inner">
+
+    <div class="footer-card">
+      <!-- Logo -->
+      <div class="footer-logo">
+        <img src="logo.png" alt="Logo Mano">
+      </div>
+
+      <!-- Contacts -->
+      <div class="footer-contacts">
+        <div class="contact">
+          <div class="contact-icon" aria-hidden="true">✉️</div>
+          <div class="contact-text">
+            <div class="contact-title">Mail</div>
+            <a class="contact-link" href="mailto:contact.mano@gmail.com">contact.mano@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact">
+          <div class="contact-icon" aria-hidden="true">📞</div>
+          <div class="contact-text">
+            <div class="contact-title">Téléphone</div>
+            <a class="contact-link" href="tel:+33756692413">+33 7 56 69 24 13</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mentions -->
+      <div class="footer-bottom">
+        <span>© 2025 Mano. Tous droits réservés.</span>
+        <a href="#">Politique de confidentialité</a>
+        <a href="#">Conditions d’utilisation</a>
+        <a href="#">Paramètres des cookies</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+</body>
+</html>
